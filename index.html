@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#7b171c">
+  <title>Merry Christmas, Ms. Villanueva ❤️</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&family=Sacramento&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="snow" aria-hidden="true"></div>
+
+  <main class="site-shell">
+    <section class="intro-screen" id="introScreen">
+      <div class="postmark">A LITTLE CHRISTMAS<br>NOTE FOR YOU</div>
+      <p class="eyebrow">DECEMBER 25, 2026 · A SPECIAL DELIVERY</p>
+      <h1>Merry Christmas,<br><span>Ms. Villanueva</span></h1>
+      <p class="intro-copy">I made a little something for you.<br>Open it when you're ready. ❤️</p>
+      <button class="primary-btn" id="openLetter">Open your letter <span>↗</span></button>
+      <p class="tiny-note">made with love, just for you</p>
+    </section>
+
+    <section class="letter-screen hidden" id="letterScreen" aria-live="polite">
+      <div class="letter-card">
+        <div class="letter-top">✦ &nbsp; A LETTER FOR YOU &nbsp; ✦</div>
+        <div class="envelope-icon" aria-hidden="true">💌</div>
+        <p class="script-line">My dearest,</p>
+        <p class="script-line">Lovey,</p>
+        <p class="letter-copy">Merry Kwismas, loveeey! First Christmas together. Mahal na mahal kita. Sana ay mahalin pa natin ang isa't-isa nang mas malalim sa araw-araw at patuloy nating piliin ang isa't-isa sa kahit anong hamon ng buhay o magiging pagsubok natin.</p>
+        <p class="letter-copy">Sobrang thankful ko kasi FINALLY GF NA KITA, at mapanghahawakan ko na ang salitang GIRLFRIEND NA KITA. At papatunayan kong deserving at worth it ang matamis mong “Oo”.</p>
+        <p class="letter-copy">At sabay nating tuparin ang ating mga pangarap nang walang naiiwan. Through UPS and DOWNS, magkasama tayo. Hindi lang bilang magkasintahan, kundi bilang mag-partner habang buhay.</p>
+        <p class="script-line signoff">I love you, lovey! ❤️</p>
+        <button class="primary-btn" id="seeInvite">Continue to your invitation <span>→</span></button>
+      </div>
+    </section>
+
+    <section class="invite-screen hidden" id="inviteScreen">
+      <p class="eyebrow">A CHRISTMAS DATE INVITATION</p>
+      <h2>Can I steal a little time<br>with you this Christmas?</h2>
+      <div class="photo-card">
+        <div class="photo-heading">a few of our little moments</div>
+        <div class="film-strip">
+          <figure><img src="assets/memory-1.png" alt="A photo together"><figcaption>one of my favorites</figcaption></figure>
+          <figure><img src="assets/memory-2.webp" alt="A blue-lit selfie together"><figcaption>this little moment</figcaption></figure>
+          <figure><img src="assets/memory-3.webp" alt="A mirror selfie together"><figcaption>us, being us</figcaption></figure>
+          <figure><img src="assets/memory-4.webp" alt="A nighttime photo together"><figcaption>another memory</figcaption></figure>
+        </div>
+        <div class="photo-footer">KEEP THESE LITTLE MEMORIES CLOSE ✦</div>
+      </div>
+
+      <div class="question-card">
+        <div class="tiny-holly">✦ ❧ ✦</div>
+        <p class="question-kicker">so, my question is...</p>
+        <h3>Will you go on a<br><em>Christmas date</em> with me?</h3>
+        <div class="cat-stage">
+          <img id="catMeme" src="https://chockit-mimimage-media.s3.amazonaws.com/media/memes/templates/otaf6wop5l41.jpg" alt="Crying cat meme">
+          <p id="catCaption">please say yes? 🥺</p>
+        </div>
+        <div class="button-row">
+          <button class="yes-btn" id="yesButton">YES! ❤️</button>
+          <button class="no-btn" id="noButton">No 🥺</button>
+        </div>
+        <p class="gentle-note" id="gentleNote">No pressure — I just wanted to ask you in a cute way.</p>
+      </div>
+
+      <div class="date-details">
+        <span class="detail-label">THE PLAN</span>
+        <div class="detail-row"><span>DATE</span><strong>December 25, 2026</strong></div>
+        <div class="detail-row"><span>TIME</span><strong>4:00 PM · afternoon</strong></div>
+        <div class="detail-row"><span>PLACE</span><strong>Lingayen Beach</strong></div>
+        <div class="detail-row"><span>DATE IDEA</span><strong>Christmas picnic date</strong></div>
+        <div class="detail-row"><span>FOOD</span><strong>We can decide together</strong></div>
+        <p class="closing-note">Lovey, kung saan ka comfortable.<br><strong>Let’s have a little Christmas picnic together. ❤️</strong></p>
+      </div>
+    </section>
+
+    <section class="yes-screen hidden" id="yesScreen">
+      <p class="eyebrow">A LITTLE CHRISTMAS YES</p>
+      <h2>YAY! IT'S A DATE! ❤️</h2>
+      <p class="yes-copy">Thank you for making this Christmas extra special.<br>I'll see you, Ms. Villanueva!</p>
+      <div class="surprise-frame">
+        <img src="assets/christmas-surprise.png" alt="Christmas scrapbook card with our photos and Merry Christmas, Ms. Villanueva">
+      </div>
+      <p class="final-line">Mag-iingat ka, aking Iniirog.<br>I love you, lovey! 🎄</p>
+      <button class="secondary-btn" id="backToInvite">Look at the invitation again</button>
+    </section>
+  </main>
+
+  <footer>Barberan · CHRISTMAS 2026</footer>
+  <script src="script.js"></script>
+</body>
+</html>
